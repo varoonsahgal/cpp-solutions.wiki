@@ -10,9 +10,7 @@ Perfect — here’s a **solution handout** you can give students after they’v
 
 If `counter` is incremented **100,000 times per thread**, then with `N` threads:
 
-[
-\text{Expected Final Value} = N \times 100,000
-]
+Expected Final Value = N × 100,000
 
 Example:
 
